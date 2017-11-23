@@ -135,3 +135,16 @@ In this example, the `ajax` method from jQuery is used because it allows cross-o
 
 For simple demo purposes, the response is assigned to the `data` argument of the success method, and then written out to the `output` tag on the page. We're just getting the surfing recommendation, but there's a lot of other data you could choose to display.
 
+##Lists
+1. First entry
+2. Second entry
+3. Third entry
+
+* bullet 1
+* bullet 2
+**Bold words**
+```
+Code sample
+```
+
+
